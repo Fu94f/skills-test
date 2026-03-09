@@ -5,6 +5,7 @@
 body{
     max-width: 1773px;
     margin: 0 auto;
+    background-color: #333333;
 }
 
 header{
@@ -161,12 +162,156 @@ header{
 
 }
 
+
+
 .section__why{
-    width: 100%;
-    margin: 0 auto;
+    min-height: 685px;
     display: flex;
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    background-color: ;
+    gap: 30px;
+    background-image: url(/images/Rectangle\ 41444.svg);
+    background-position: center;
+    background-size:cover;
+    background-repeat: no-repeat;
+
+    
+}
+
+.card{
+    max-width: 580px;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    .btn-secondary{
+        max-width: 228px;
+        font-family:fonts.$font-primary; 
+        font-size: 16px;
+        line-height: 26px;
+        letter-spacing: 1.2px;
+        padding: 10px 20px;
+        margin-top: 20px;
+
+    }
+   
+}
+
+.card__text{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    color: fonts.$text-color;
+
+
+    h2{
+        font-family: fonts.$font-secondary;
+        font-size: 36px;
+        line-height: 26px;
+    }
+
+    p{
+        font-family: fonts.$font-primary;
+        font-size: 16px;
+        line-height: 26px;
+        letter-spacing: 1.6px;
+    }
+
+
+    
+}
+
+
+.pictures{
+    width: 400px;
+    max-height: 100%;
+    display:flex;
+    flex-direction: column;
+    gap:10px;
+    margin-top: 0;
+}
+
+.img{
+    width: auto;
+    height: auto;
+}
+
+.img__top{
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.img__bottom{
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.section__how{
+    width: 100%;
+    max-height: 340px;
+    height: 100%;
+    background-color: #333333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.container{
+    max-width: 900px;
+    width: 100%;
+    max-height: 250px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px;
+    padding:30px;
+    background-image: url(/images/Shape\ 1.svg);
+    background-repeat: no-repeat;
+    background-position:center 10%;
+    
+    background-size: 70%;
+}
+
+
+.box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+}
+.box p{
+    font-size: 36px;
+    color: white;
+    margin:0;
+}
+
+.svg-icon{
+    width: 80px;
+    height:80px;
+    background-color: #333333;
+
+    display: flex;
+    margin:0;
+    align-items: flex-end;
+   
+    
 }
