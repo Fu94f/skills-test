@@ -367,7 +367,7 @@ header{
         font-size: 20px;
         line-height: 26px;
         letter-spacing:0;
-        margin-top:0;
+        margin:0 10px 0 10px;
     }
 
     p{
@@ -434,14 +434,72 @@ header{
         letter-spacing:0;
         margin:0 20px 0;
 
-
-         span{
+        span{
             font-size: 25px;
             color: #5474FD;
-         }
+        }
     }
 
 }
 
+.footer {
+  background:#333333;
+  padding: 30px 0;
+}
+
+.footer__container {
+  max-width: 1770px;
+  margin: 0 auto;
+  text-align: center;
+  color: fonts.$text-color;
+
+}
+
+.footer__logo {
+  font-size: 24px;
+  line-height: 26px;
+  letter-spacing: 3.36px;
+  margin-bottom:0;
+  font-family:fonts.$font-primary;
+  color: fonts.$text-color;
+  text-align: center;
+}
+
+.footer__text {
+  font-size: 14px;
+  font-size: 22px;
+  line-height: 26px;
+  letter-spacing:1.6px;
+  font-weight:lighter;
+  margin-top:10px;
+  font-family: fonts.$font-secondary;
+    
+}
+
+.footer__list{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+}
+
+.footer__list a{
+   text-decoration: none;
+   color: fonts.$text-color;
+}
+
+.icon__blue{
+    color: #5474FD;
+}
+
+.icon__blue:hover{
+    color:purple;
+}
+
+.footer__icons a:hover{
+  color:purple;
+}
 
 
