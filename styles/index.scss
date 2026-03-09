@@ -251,17 +251,6 @@ header{
 }
 
 
-
-
-
-
-
-
-
-
-
-
-
 .section__how{
     width: 100%;
     max-height: 340px;
@@ -315,3 +304,144 @@ header{
    
     
 }
+
+.section__testimonials{
+    max-width: 1770px;
+    min-height:700px;
+    width: 100%;
+    display: flex;
+    
+   
+
+}
+
+.section__testimonials-top{
+    background-image: url(/images/Rectangle\ 414\ 45.svg);
+    background-image: cover;
+}
+
+.section__testimonials-bottom{
+    background-image: url(/images/Rectangle\ bottom.svg);
+    background-image: cover;
+}
+
+.row{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    margin: 30px;
+
+}
+
+.row__bottom{
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    width: 100%;
+    margin: 30px;
+
+}
+
+.row__card{
+    max-width:543px;
+    height: 374px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+    background:rgba(51, 51, 51, 0.8);   
+    border: #333333;
+    color: fonts.$text-color;
+
+    .subtitle{
+        font-family: fonts.$font-primary;
+        font-size: 20px;
+        line-height: 26px;
+        letter-spacing: 1.5px;
+        margin:10px;
+
+    }
+
+    h3{
+        font-family: fonts.$font-primary;
+        font-size: 20px;
+        line-height: 26px;
+        letter-spacing:0;
+        margin-top:0;
+    }
+
+    p{
+        font-family: fonts.$font-primary;
+        font-size: 16px;
+        line-height: 26px;
+        letter-spacing:0;
+        margin:10px;
+    }
+
+    .btn{
+        width:228px;
+        height: 63px;
+        margin-top: 20px;
+    }
+}
+
+
+.section__tourist{
+    max-width: 1770px;
+    min-height:700px;
+    width: 100%;
+    background-image: url(/images/Rectangle41.svg);
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+    color: fonts.$text-color;
+
+}
+
+.container__title{
+    font-family: fonts.$font-primary;
+    font-size: 20px;
+    line-height: 26px;
+    letter-spacing:0;
+    margin:20px;
+}
+
+.container__bottom{
+    max-width: 1000px;
+    box-sizing: border-box;
+    background-color: #333333;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+    
+   h3{
+    font-family: fonts.$font-primary;
+        font-size: 20px;
+        line-height: 26px;
+        letter-spacing:0;
+        margin-bottom: 0;
+    }
+
+    .container__text{
+        font-family: fonts.$font-primary;
+        font-size: 16px;
+        line-height: 26px;
+        letter-spacing:0;
+        margin:0 20px 0;
+
+
+         span{
+            font-size: 25px;
+            color: #5474FD;
+         }
+    }
+
+}
+
+
+
